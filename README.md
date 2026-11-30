@@ -12,7 +12,7 @@ All code is written in R. Each project folder has its own README with instructio
 | 2 | [Concert_Rabbit](#2-concert_rabbit) | Statistics and figures for the CONCERT rabbit experiments (Scenarios A & B) | ✅ Completed |
 | 3 | [Cohort](#3-cohort) | The Scenario A analysis with all models pooled together, to show overall trends | ✅ Completed |
 | 4 | [PAD](#4-pad) | Plate-reader absorbance analysis: group curves, timing measurements and an Excel workbook | ✅ Completed |
-| 5 | [REDCap](#5-redcap) | Reads scanned lab reports and uploads the results to the REDCap database | 🚧 In progress |
+| 5 | [REDCap](#5-redcap) | Reads scanned lab reports and uploads the results to the REDCap database | ✅ Completed |
 
 ---
 
