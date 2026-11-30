@@ -4,6 +4,11 @@ Code for projects carried out during summer 2026 for the **CBOTH lab** at the Un
 
 All code is written in R.
 
+> [!NOTE]
+> To download and access this github:
+>- please make sure you have `Git` installed on your device
+>- Follow the `Terminal_Commands` Markdown file to download and save a local instance of this github onto your device 
+
 ## Projects at a glance
 
 | # | Project | What it does | Status |
