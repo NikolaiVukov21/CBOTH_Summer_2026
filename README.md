@@ -2,7 +2,7 @@
 
 Code for projects carried out during summer 2026 for the **CBOTH lab** at the University of Maryland, Baltimore. The repository was created in June 2026 by **Nikolai I. Vukov**, summer intern.
 
-All code is written in R. Each project folder has its own README with instructions.
+All code is written in R.
 
 ## Projects at a glance
 
