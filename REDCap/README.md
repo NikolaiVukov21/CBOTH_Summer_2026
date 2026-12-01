@@ -57,7 +57,7 @@ An Excel workbook in the **Processed PDFs** folder with:
 Timepoints are filled in order. If a rabbit doesn't have exactly 9 rows, its timepoints are flagged orange so you can confirm them.
  
 **Optional — `Annotated_Images` folder:** a picture of every lab page with what the script read drawn on it, one folder per rabbit. Useful to quickly locate and find the missing or unsure values.
- 
+
 ### Settings
  
 All adjustable options are at the top of the script, each with a short note. The most useful:
@@ -66,7 +66,11 @@ All adjustable options are at the top of the script, each with a short note. The
 - `ANNOATE_FLAGGED_ONLY`: have the annotated pictures show only the uncertain values.
 - `ANNOATE_SHOW_OCR_TEXT`: Show OCR text above crop boxes
 ---
- 
+
+### Video Guide:
+
+https://github.com/user-attachments/assets/f6de37d3-750c-463f-8a5b-accf6463f651
+
 ## 3. REDCap Uploader — `R_Script_Excel`
  
 Takes the reviewed Excel workbook and uploads it to REDCap.
@@ -80,7 +84,10 @@ Takes the reviewed Excel workbook and uploads it to REDCap.
 5. **Marks completed forms.** Each form (ABG, CBC, …) with data in it is marked "unverified" in REDCap, ready for review there.
 6. **Saves a backup and uploads.** A dated copy of everything sent is saved as a CSV in the **Output Sheets** folder, then the data is uploaded to the university's REDCap server (https://umbredcap.umaryland.edu).
 ---
- 
+### Video Guide:
+
+https://github.com/user-attachments/assets/6b3cc144-5650-450b-9036-5cb1a5351d32
+
 ## Good to know
  
 - **Always review the orange cells before uploading.** The script flags what it's unsure about, but it can't fix every scan.
