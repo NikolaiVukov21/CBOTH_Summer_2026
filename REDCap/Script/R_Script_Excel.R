@@ -13,7 +13,7 @@ if(length(new_packages) > 0) {install.packages(new_packages)}
 suppressPackageStartupMessages(lapply(required_packages,library,character.only = TRUE))
 
 if(Excel_File_Path !=" "){
-  Excel_File_Path<-gsub("\\\\","/",Excel_File_Path,ignore.case=FALSE)
+  Excel_File_Path<-normalizePath(gsub('"',"",Excel_File_Path),winslash ="/",mustWork=TRUE)
 }
 
 
@@ -171,12 +171,7 @@ process_lowres_rabbitdata<- function(file_path,arm){
     }else{
       tbvr_val <- NA
     }
-    
-    cat(subject_id_val)
-    cat("|")
-    
-    
-    
+
     if(!is.null(tbvr_val)){
     if (tbvr_val >1 & tbvr_val<6){
       tbvr_val=tbvr_val/10
