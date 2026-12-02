@@ -14,7 +14,8 @@ This project takes the lab printouts from the rabbit experiments (Scenarios A–
 **The usual workflow:** run the PDF reader → review the flagged (orange) cells in Excel → run the uploader.
 
 ## Access:
-> [!IMPORTANT] link: https://umbredcap.umaryland.edu/redcap_v17.3.32/index.php?pid=1697
+> [!IMPORTANT] 
+> Link: https://umbredcap.umaryland.edu/redcap_v17.3.32/index.php?pid=1697 <br>
 > Users must have access to the REDCap before being able to access the project
 ---
  
