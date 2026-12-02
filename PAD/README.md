@@ -118,7 +118,4 @@ The last section of the script, *Testing*, runs the same measurements on a sampl
 ## Known issues
 
 - **The input path is hard-coded.** `csv_file` and the test file path point to one computer and must be changed on any other.
-- **The annotated graph has no axis labels.** The `coord_cartesian(...)` line is missing a `+` at the end, so the `labs(...)` line below it is never applied.
-- **The "Average Blank" column isn't saved.** `df_mOD %>% mutate("Average Blank" = ...)` isn't assigned back to `df_mOD`.
 - **The blank wells must be the last three columns.** If the plate layout changes, the blank correction will be wrong.
-- **`geom_line(se = FALSE)`:** `se` isn't a setting of `geom_line`, so R prints a warning. It's harmless and can be removed.
