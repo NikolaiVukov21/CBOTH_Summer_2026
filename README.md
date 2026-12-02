@@ -11,13 +11,13 @@ All code is written in R.
 
 ## Projects at a glance
 
-| # | Project | What it does | Status |
-|---|---|---|---|
-| 1 | [TEG](#1-teg) | Statistics, tables and graphs for TEG (clotting) results | ✅ Completed: needs to scale |
-| 2 | [Concert_Rabbit](#2-concert_rabbit) | Statistics and figures for the CONCERT rabbit experiments (Scenarios A & B) | ✅ Completed |
-| 3 | [Cohort](#3-cohort) | The Scenario A analysis with all models pooled together, to show overall trends | ✅ Completed |
-| 4 | [PAD](#4-pad) | Plate-reader absorbance analysis: group curves, timing measurements and an Excel workbook | ✅ Completed |
-| 5 | [REDCap](#5-redcap) | Reads scanned lab reports and uploads the results to the REDCap database | ✅ Completed |
+| # | Project | Folder Name |What it does | Status |
+|---|---|---|---|---|
+| 1 | [TEG](#1-teg) | [Tegs_Graphing](Tegs_Graphing) |Statistics, tables and graphs for TEG (clotting) results | ✅ Completed: needs to scale |
+| 2 | [Concert_Rabbit](#2-concert_rabbit) | [Concert_Rabbit](Concert_Rabbit) | Statistics and figures for the CONCERT rabbit experiments (Scenarios A & B) | ✅ Completed |
+| 3 | [Cohort](#3-cohort) | [Cohort](Cohort) | The Scenario A analysis with all models pooled together, to show overall trends | ✅ Completed |
+| 4 | [PAD](#4-pad) | [PAD](PAD) | Plate-reader absorbance analysis: group curves, timing measurements and an Excel workbook | ✅ Completed |
+| 5 | [REDCap](#5-redcap) | [REDCap](REDCap) | Reads scanned lab reports and uploads the results to the REDCap database | ✅ Completed |
 
 ---
 
