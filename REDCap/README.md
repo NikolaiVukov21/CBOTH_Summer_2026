@@ -12,7 +12,10 @@ This project takes the lab printouts from the rabbit experiments (Scenarios A–
 | 3 | `R_Script_Excel` | Checks the Excel workbook and uploads it to REDCap. |
  
 **The usual workflow:** run the PDF reader → review the flagged (orange) cells in Excel → run the uploader.
- 
+
+## Access:
+> [!IMPORTANT] link: https://umbredcap.umaryland.edu/redcap_v17.3.32/index.php?pid=1697
+> Users must have access to the REDCap before being able to access the project
 ---
  
 ## 1. Setup — `R_Setup_Script`
